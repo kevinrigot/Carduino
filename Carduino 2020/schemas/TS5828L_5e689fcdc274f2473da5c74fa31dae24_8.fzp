@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<module referenceFile="router_1.fzp" moduleId="TS5828L_5e689fcdc274f2473da5c74fa31dae24_8" fritzingVersion="0.9.3b">
+ <version>4</version>
+ <author>Kevin</author>
+ <title>TS5828L</title>
+ <label>TS5828L</label>
+ <date>lun. nov. 2 2020</date>
+ <url/>
+ <tags>
+  <tag>Transmitter</tag>
+  <tag>TS5828L</tag>
+  <tag>5.8Ghz</tag>
+  <tag>Radio</tag>
+ </tags>
+ <properties>
+  <property name="family">tx</property>
+  <property name="variant">variant 1</property>
+  <property name="layer"></property>
+  <property name="part number"></property>
+  <property name="editable pin labels">false</property>
+ </properties>
+ <description>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
+&lt;html>&lt;head>&lt;meta name="qrichtext" content="1" />&lt;style type="text/css">
+p, li { white-space: pre-wrap; }
+&lt;/style>&lt;/head>&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;">
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#ff0000;">Item Name: TS5828L FPV Transmitter &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Channel: 48CH&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Frequency: 5.6G-5.9G&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Current: 190mA/12V&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Temp.: -10-85&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Video Bandwidth: 8M&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Audio Bandwidth: 6.5M&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Antenna: RP-SMA&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Size: 38x18x8mm&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'arial,helvetica,sans-serif'; font-size:22px; color:#000000;">Weight: 16g&lt;/span>&lt;/p>&lt;/body>&lt;/html></description>
+ <views>
+  <iconView>
+   <layers image="icon/TS5828L_86e788fb4177901429eeb9f518030d90_8_icon.svg">
+    <layer layerId="icon"/>
+   </layers>
+  </iconView>
+  <breadboardView>
+   <layers image="breadboard/TS5828L_86e788fb4177901429eeb9f518030d90_8_breadboard.svg">
+    <layer layerId="breadboard"/>
+   </layers>
+  </breadboardView>
+  <schematicView>
+   <layers image="schematic/TS5828L_86e788fb4177901429eeb9f518030d90_8_schematic.svg">
+    <layer layerId="schematic"/>
+   </layers>
+  </schematicView>
+ </views>
+ <connectors>
+  <connector name="Ground" id="connector0" type="female">
+   <description>Ground</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector0pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector0pin" layer="schematic" terminalId="connector0terminal"/>
+    </schematicView>
+   </views>
+  </connector>
+  <connector name="Audio" id="connector1" type="female">
+   <description>Audio</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector1pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector1pin" layer="schematic" terminalId="connector1terminal"/>
+    </schematicView>
+   </views>
+  </connector>
+  <connector name="Video" id="connector2" type="female">
+   <description>Video</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector2pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/>
+    </schematicView>
+   </views>
+  </connector>
+  <connector name="Ground" id="connector3" type="female">
+   <description>Ground</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector3pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector3pin" layer="schematic" terminalId="connector3terminal"/>
+    </schematicView>
+   </views>
+  </connector>
+  <connector name="VIN" id="connector4" type="female">
+   <description>7-24V</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector4pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector4pin" layer="schematic"/>
+    </schematicView>
+   </views>
+  </connector>
+ </connectors>
+</module>

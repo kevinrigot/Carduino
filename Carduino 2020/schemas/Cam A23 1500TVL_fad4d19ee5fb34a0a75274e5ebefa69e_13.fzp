@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<module referenceFile="sparkfun-sensors-transchiptc5747-.fzp" moduleId="Cam A23 1500TVL_fad4d19ee5fb34a0a75274e5ebefa69e_13" fritzingVersion="0.7.2b">
+ <!-- generated from Sparkfun Eagle Library 'SparkFun-Sensors' TRANSCHIPTC5747  -->
+ <version>4</version>
+ <date>lun. nov. 2 2020</date>
+ <label>U</label>
+ <author>Kevin</author>
+ <description>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
+&lt;html>&lt;head>&lt;meta name="qrichtext" content="1" />&lt;style type="text/css">
+p, li { white-space: pre-wrap; }
+&lt;/style>&lt;/head>&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;">
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; font-weight:696; color:#ff0000;">700TVL Camera w/ 2.8mm wide angle lens for FPV Race RC Quad Drone&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:14px; color:#000000; background-color:#ffffff;"> &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; font-weight:696; color:#ff0000;">Description:&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:14px; color:#000000; background-color:#ffffff;"> &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">It comes preconfigured for any FPV flying condition with a 2.8mm wide angle lens. &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">Since FPV cameras tend to be the &amp;quot;first point of impact&amp;quot;, we have additionally added water resistance into the design.&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:14px; color:#000000; background-color:#ffffff;"> &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; font-weight:696; color:#000000;">Features:&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:14px; color:#000000; background-color:#ffffff;"> &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">&amp;quot;Zero&amp;quot; latency (less than 1ms end to end)&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">700 TVL - the highest possible resolution without adding additional latency&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">Tuned both for day and night flying&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">2.8mm wide angle lens&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">Lightweight plastic enclosure, matching popular older cameras for mounting compatibility&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">Wide voltage input range (7.5V--13V)&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:14px; color:#000000; background-color:#ffffff;"> &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; font-weight:696; color:#000000;">Spec:&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:14px; color:#000000; background-color:#ffffff;"> &lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">Lens: 2.8mm&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">Model: PAL&lt;/span>&lt;/p>
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; background-color:#ffffff;">&lt;span style=" font-family:'Open Sans,Arial,Helvetica,sans-serif,Heiti'; font-size:22px; color:#000000;">Weight: 11g&lt;/span>&lt;/p>&lt;/body>&lt;/html></description>
+ <title>FPV Cam A23 1500TVL</title>
+ <tags>
+  <tag>CAMERA</tag>
+  <tag>2.3mm lens</tag>
+  <tag>FPV</tag>
+  <tag>A23</tag>
+  <tag>700TVL</tag>
+  <tag>2.1mm lens</tag>
+  <tag>1500TVL</tag>
+ </tags>
+ <properties>
+  <property name="package">camera_sfv24r-2st_2</property>
+  <property name="layer"></property>
+  <property name="part number"></property>
+  <property name="family">camera</property>
+  <property name="variant">variant 1</property>
+  <property name="technology">CMOS</property>
+ </properties>
+ <views>
+  <breadboardView>
+   <layers image="breadboard/Cam A23 1500TVL_fad4d19ee5fb34a0a75274e5ebefa69e_13_breadboard.svg">
+    <layer layerId="breadboard"/>
+   </layers>
+  </breadboardView>
+  <schematicView>
+   <layers image="schematic/Cam A23 1500TVL_fad4d19ee5fb34a0a75274e5ebefa69e_13_schematic.svg">
+    <layer layerId="schematic"/>
+   </layers>
+  </schematicView>
+  <pcbView>
+   <layers image="pcb/Cam A23 1500TVL_fad4d19ee5fb34a0a75274e5ebefa69e_13_pcb.svg">
+    <layer layerId="copper1"/>
+    <layer layerId="silkscreen"/>
+   </layers>
+  </pcbView>
+  <iconView>
+   <layers image="icon/Cam A23 1500TVL_fad4d19ee5fb34a0a75274e5ebefa69e_13_icon.svg">
+    <layer layerId="icon"/>
+   </layers>
+  </iconView>
+ </views>
+ <connectors>
+  <connector name="GND" id="connector1" type="female">
+   <description>GND</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector1pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector1pin" layer="schematic" terminalId="connector1terminal"/>
+    </schematicView>
+    <pcbView>
+     <p svgId="connector1pad" layer="copper1"/>
+    </pcbView>
+   </views>
+  </connector>
+  <connector name="Video" id="connector2" type="female">
+   <description>Video</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector2pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/>
+    </schematicView>
+    <pcbView>
+     <p svgId="connector2pad" layer="copper1"/>
+    </pcbView>
+   </views>
+  </connector>
+  <connector name="VIN" id="connector0" type="female">
+   <description>VIN</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector0pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector0pin" layer="schematic" terminalId="connector0terminal"/>
+    </schematicView>
+    <pcbView>
+     <p svgId="connector0pad" layer="copper1"/>
+    </pcbView>
+   </views>
+  </connector>
+  <connector name="OSD Vin" id="connector3" type="female">
+   <description>OSD Vin</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector3pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector3pin" layer="schematic"/>
+    </schematicView>
+    <pcbView>
+     <p svgId="connector3pin" layer="copper1"/>
+    </pcbView>
+   </views>
+  </connector>
+  <connector name="OSD GND" id="connector4" type="female">
+   <description>OSD GND</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector4pin" layer="breadboard"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector4pin" layer="schematic"/>
+    </schematicView>
+    <pcbView>
+     <p svgId="connector4pin" layer="copper1"/>
+    </pcbView>
+   </views>
+  </connector>
+ </connectors>
+ <buses/>
+</module>
