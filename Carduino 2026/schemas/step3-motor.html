@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carduino 2026 - Step 3 wiring</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0 auto; padding: 24px; max-width: 1100px; font: 16px/1.5 system-ui, sans-serif; color: #1d2733; background: #f6f7f9; }
+  h1 { margin: 0; font-size: 1.6rem; }
+  h2 { margin: 0 0 8px; font-size: 1.1rem; }
+  p { margin: 4px 0 16px; }
+  .panel { background: #fff; border: 1px solid #d5dbe2; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .scroll { overflow-x: auto; }
+  .main { display: block; width: 100%; min-width: 760px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .grid svg { display: block; width: 100%; max-width: 360px; margin: auto; }
+  .warn { border-left: 5px solid #c62828; }
+  ul { margin: 0; padding-left: 20px; }
+  text { font-family: system-ui, sans-serif; fill: #1d2733; font-size: 16px; }
+  .name { font-size: 20px; font-weight: 700; }
+  .light text, text.light { fill: #fff; }
+  .small { font-size: 13px; }
+  .mid { text-anchor: middle; }
+  .end { text-anchor: end; }
+  .wire { fill: none; stroke-width: 5; stroke-linecap: round; }
+  .ce { stroke: #2e9d45; } .csn { stroke: #1e66d0; } .miso { stroke: #d9a900; }
+  .mosi { stroke: #8e3fb0; } .sck { stroke: #e5731a; }
+  .v5 { stroke: #c62828; } .v3 { stroke: #e0559a; } .gnd { stroke: #111; }
+  .pin { fill: #fff; stroke: #1d2733; stroke-width: 2; }
+  .sig { stroke: #e5731a; } .bat { stroke: #7a1fa2; }
+</style>
+</head>
+<body>
+<h1>Step 3: ESC and motor</h1>
+<p>Adds the F05428 ESC and the drive motor. Keep the <a href="step1-radio.html">step 1 radio</a> and <a href="step2-steering.html">step 2 steering</a> wiring as they are. The Mega stays powered by USB.</p>
+
+<div class="panel scroll">
+<svg class="main" viewBox="0 0 1100 600" role="img" aria-label="Wiring between the Arduino Mega, the ESC, the motor and the 2S battery">
+  <rect x="40" y="40" width="260" height="260" rx="12" fill="#11708a"/>
+  <rect x="460" y="40" width="260" height="260" rx="12" fill="#26313d"/>
+  <rect x="860" y="40" width="200" height="260" rx="12" fill="#5a4636"/>
+  <rect x="40" y="400" width="260" height="170" rx="12" fill="#3a3f45"/>
+  <rect x="460" y="460" width="260" height="110" rx="12" fill="#4a5a2a"/>
+
+  <path class="wire sig" d="M300 140H460"/>
+  <path class="wire gnd" d="M300 220H460M720 220H860M640 300V460M300 540H460M170 300V400"/>
+  <path class="wire v5" d="M460 180H415" stroke-dasharray="4 9"/>
+  <path d="M396 171L412 189M412 171L396 189" stroke="#c62828" stroke-width="4"/>
+  <path class="wire v5" d="M720 140H860"/>
+  <path class="wire bat" d="M540 300V460M300 490H460"/>
+  <rect x="516" y="345" width="48" height="64" rx="4" fill="#fff" stroke="#1d2733" stroke-width="2"/>
+
+  <g class="light">
+    <text class="name" x="65" y="85">Arduino Mega 2560</text>
+    <text class="end" x="282" y="145">9</text><text class="end" x="282" y="225">GND</text>
+    <text class="small" x="65" y="255">USB to laptop</text>
+    <text class="name" x="485" y="85">ESC F05428</text>
+    <text x="478" y="145">Signal</text><text x="478" y="185">+ (red)</text><text x="478" y="225">−</text>
+    <text class="end" x="702" y="145">Motor +</text><text class="end" x="702" y="225">Motor −</text>
+    <text class="mid small" x="540" y="285">Battery +</text><text class="mid small" x="640" y="285">Battery −</text>
+    <text class="name" x="885" y="85">Motor</text><text x="878" y="145">+</text><text x="878" y="225">−</text>
+    <text class="name" x="65" y="440">Step 2, unchanged</text>
+    <text class="small" x="65" y="462">Converter and servo</text>
+    <text class="end" x="282" y="495">5 A fuse, switch, IN+</text><text class="end" x="282" y="545">IN−</text>
+    <text class="mid" x="540" y="486">+</text><text class="mid" x="640" y="486">−</text>
+    <text x="478" y="496">+</text><text x="478" y="546">−</text>
+    <text class="name end" x="700" y="530">Battery 2S2P</text><text class="small end" x="700" y="552">up to 8.4 V</text>
+  </g>
+  <g class="mid small">
+    <text x="380" y="130">Signal</text><text x="352" y="185">unused</text><text x="380" y="242">GND</text>
+    <text x="540" y="382">30 A</text>
+  </g>
+  <text class="small end" x="506" y="382">Fuse</text>
+  <text class="small" x="182" y="355">GND from step 2</text>
+  <text class="small" x="740" y="385">ESC, battery and motor wires: thick, as short as possible</text>
+  <g class="pin"><circle cx="300" cy="140" r="6"/><circle cx="300" cy="220" r="6"/><circle cx="460" cy="140" r="6"/><circle cx="460" cy="180" r="6"/><circle cx="460" cy="220" r="6"/><circle cx="720" cy="140" r="6"/><circle cx="720" cy="220" r="6"/><circle cx="860" cy="140" r="6"/><circle cx="860" cy="220" r="6"/><circle cx="540" cy="300" r="6"/><circle cx="640" cy="300" r="6"/><circle cx="540" cy="460" r="6"/><circle cx="640" cy="460" r="6"/><circle cx="460" cy="490" r="6"/><circle cx="460" cy="540" r="6"/><circle cx="300" cy="490" r="6"/><circle cx="300" cy="540" r="6"/></g>
+</svg>
+</div>
+
+<div class="grid">
+  <div class="panel">
+    <h2>ESC signal plug</h2>
+    <p>Pull the red middle wire out of the plug and tape it.</p>
+    <svg viewBox="0 0 360 170" role="img" aria-label="ESC plug: signal to pin 9, red not connected, black to GND">
+      <rect x="80" y="10" width="200" height="60" rx="6" fill="#26313d"/>
+      <path class="wire sig" d="M120 70V115"/><path class="wire v5" d="M180 70V115" stroke-dasharray="4 9"/><path class="wire gnd" d="M240 70V115"/>
+      <g class="mid small"><text x="108" y="135">White/orange</text><text x="180" y="135">Red</text><text x="252" y="135">Black/brown</text>
+      <text x="108" y="154">Pin 9</text><text x="180" y="154">Nothing</text><text x="252" y="154">GND</text></g>
+    </svg>
+  </div>
+  <div class="panel">
+    <h2>First test</h2>
+    <ul>
+      <li>Lift the car so that no wheel touches anything.</li>
+      <li>Turn on the remote, then the Mega (USB), then the ESC. Wait 3 seconds.</li>
+      <li>Push the throttle slowly forward, release it, then pull it slowly back.</li>
+      <li>Drive slowly and turn off the remote: the wheels must stop in about 1 second.</li>
+      <li>To finish, switch off the ESC first.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="panel warn">
+  <h2>Before connecting the battery</h2>
+  <ul>
+    <li>The ESC's red signal wire is an output. Never join it to the Mega's 5V or the step 2 converter.</li>
+    <li>Check battery + and − twice: reversed polarity destroys the ESC.</li>
+    <li>Connect the ESC at the battery, not behind the 5 A fuse and switch of step 2.</li>
+    <li>Connect the ESC's battery − before its signal plug. Otherwise the motor current can return through the Mega.</li>
+    <li>Place the 30 A fuse close to the battery.</li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carduino 2026 - Step 1 wiring</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0 auto; padding: 24px; max-width: 1100px; font: 16px/1.5 system-ui, sans-serif; color: #1d2733; background: #f6f7f9; }
+  h1 { margin: 0; font-size: 1.6rem; }
+  h2 { margin: 0 0 8px; font-size: 1.1rem; }
+  p { margin: 4px 0 16px; }
+  .panel { background: #fff; border: 1px solid #d5dbe2; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .scroll { overflow-x: auto; }
+  .main { display: block; width: 100%; min-width: 760px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .grid svg { display: block; width: 100%; max-width: 360px; margin: auto; }
+  .warn { border-left: 5px solid #c62828; }
+  ul { margin: 0; padding-left: 20px; }
+  text { font-family: system-ui, sans-serif; fill: #1d2733; font-size: 16px; }
+  .name { font-size: 20px; font-weight: 700; }
+  .light text, text.light { fill: #fff; }
+  .small { font-size: 13px; }
+  .mid { text-anchor: middle; }
+  .end { text-anchor: end; }
+  .wire { fill: none; stroke-width: 5; stroke-linecap: round; }
+  .ce { stroke: #2e9d45; } .csn { stroke: #1e66d0; } .miso { stroke: #d9a900; }
+  .mosi { stroke: #8e3fb0; } .sck { stroke: #e5731a; }
+  .v5 { stroke: #c62828; } .v3 { stroke: #e0559a; } .gnd { stroke: #111; }
+  .pin { fill: #fff; stroke: #1d2733; stroke-width: 2; }
+</style>
+</head>
+<body>
+<h1>Step 1: radio to Mega</h1>
+<p>Arduino Mega 2560 + NRF24L01+PA+LNA, powered from the laptop by USB. Wire colors match the 2020 car diagram for the five signals.</p>
+
+<div class="panel scroll">
+<svg class="main" viewBox="0 0 1100 600" role="img" aria-label="Wiring between the Arduino Mega, LM1117 regulator, capacitor and NRF24 radio">
+  <rect x="40" y="40" width="260" height="520" rx="12" fill="#11708a"/>
+  <rect x="800" y="40" width="260" height="520" rx="12" fill="#26313d"/>
+  <rect x="450" y="345" width="140" height="100" rx="6" fill="#3a3f45"/>
+
+  <g class="light">
+    <text class="name" x="65" y="85">Arduino</text>
+    <text class="name" x="65" y="111">Mega 2560</text>
+    <text class="small" x="65" y="300">USB to laptop</text>
+    <text class="name" x="1035" y="85" text-anchor="end">NRF24L01</text>
+    <text class="name" x="1035" y="111" text-anchor="end">+PA+LNA</text>
+    <text class="mid" x="520" y="372" font-weight="700">LM1117-3.3</text>
+    <text x="464" y="405">IN</text>
+    <text class="end" x="576" y="405">OUT</text>
+    <text class="mid" x="520" y="434">GND</text>
+    <g class="end">
+      <text x="282" y="145">7</text><text x="282" y="185">8</text>
+      <text x="282" y="225">50</text><text x="282" y="265">51</text><text x="282" y="305">52</text>
+      <text x="282" y="405">5V</text><text x="282" y="525">GND</text>
+    </g>
+    <text x="818" y="145">CE</text><text x="818" y="185">CSN</text>
+    <text x="818" y="225">MISO</text><text x="818" y="265">MOSI</text><text x="818" y="305">SCK</text>
+    <text x="818" y="345">IRQ (not connected)</text>
+    <text x="818" y="405">VCC (3.3V only)</text><text x="818" y="525">GND</text>
+  </g>
+
+  <path class="wire ce" d="M300 140H800"/><path class="wire csn" d="M300 180H800"/>
+  <path class="wire miso" d="M300 220H800"/><path class="wire mosi" d="M300 260H800"/>
+  <path class="wire sck" d="M300 300H800"/>
+  <path class="wire v5" d="M300 400H450"/>
+  <path class="wire v3" d="M590 400H800M695 400V452"/>
+  <path class="wire gnd" d="M300 520H800M520 445V520M695 466V520"/>
+  <path d="M670 452H720M670 466H720" stroke="#1d2733" stroke-width="5"/>
+  <circle cx="695" cy="400" r="7" fill="#e0559a"/>
+  <circle cx="520" cy="520" r="7"/><circle cx="695" cy="520" r="7"/>
+
+  <g class="mid small">
+    <text x="550" y="132">CE</text><text x="550" y="172">CSN</text><text x="550" y="212">MISO</text>
+    <text x="550" y="252">MOSI</text><text x="550" y="292">SCK</text>
+    <text x="375" y="390">5V</text><text x="642" y="390">3.3V</text><text x="410" y="510">GND</text>
+  </g>
+  <text x="652" y="448" font-weight="700">+</text>
+  <text class="small" x="728" y="457">10 µF</text><text class="small" x="728" y="474">or more</text>
+
+  <g class="pin">
+    <circle cx="300" cy="140" r="6"/><circle cx="300" cy="180" r="6"/><circle cx="300" cy="220" r="6"/>
+    <circle cx="300" cy="260" r="6"/><circle cx="300" cy="300" r="6"/><circle cx="300" cy="400" r="6"/><circle cx="300" cy="520" r="6"/>
+    <circle cx="800" cy="140" r="6"/><circle cx="800" cy="180" r="6"/><circle cx="800" cy="220" r="6"/>
+    <circle cx="800" cy="260" r="6"/><circle cx="800" cy="300" r="6"/><circle cx="800" cy="340" r="6"/>
+    <circle cx="800" cy="400" r="6"/><circle cx="800" cy="520" r="6"/>
+    <circle cx="450" cy="400" r="6"/><circle cx="590" cy="400" r="6"/><circle cx="520" cy="445" r="6"/>
+  </g>
+</svg>
+</div>
+
+<div class="grid">
+  <div class="panel">
+    <h2>Radio header</h2>
+    <p>Component side facing you, antenna up.</p>
+    <svg viewBox="0 0 360 200" role="img" aria-label="Radio header: top row VCC, CSN, MOSI, IRQ; bottom row GND, CE, SCK, MISO">
+      <rect x="20" y="10" width="320" height="180" rx="8" fill="#26313d"/>
+      <text class="light mid small" x="180" y="38">antenna this way ↑</text>
+      <g class="mid small light">
+        <text x="66" y="75">VCC</text><text x="142" y="75">CSN</text><text x="218" y="75">MOSI</text><text x="294" y="75">IRQ</text>
+        <text x="66" y="176">GND</text><text x="142" y="176">CE</text><text x="218" y="176">SCK</text><text x="294" y="176">MISO</text>
+      </g>
+      <g stroke="#fff" stroke-width="2">
+        <circle cx="66" cy="98" r="12" fill="#e0559a"/><circle cx="142" cy="98" r="12" fill="#1e66d0"/>
+        <circle cx="218" cy="98" r="12" fill="#8e3fb0"/><circle cx="294" cy="98" r="12" fill="#777"/>
+        <circle cx="66" cy="142" r="12" fill="#111"/><circle cx="142" cy="142" r="12" fill="#2e9d45"/>
+        <circle cx="218" cy="142" r="12" fill="#e5731a"/><circle cx="294" cy="142" r="12" fill="#d9a900"/>
+      </g>
+    </svg>
+  </div>
+  <div class="panel">
+    <h2>LM1117-3.3 legs</h2>
+    <p>Printed side facing you, legs down.</p>
+    <svg viewBox="0 0 360 200" role="img" aria-label="LM1117 legs from left to right: GND, OUT, IN">
+      <rect x="110" y="8" width="140" height="28" fill="#aab2ba"/>
+      <rect x="100" y="34" width="160" height="70" rx="4" fill="#3a3f45"/>
+      <text class="light mid" x="180" y="75">LM1117-3.3</text>
+      <path class="wire gnd" d="M130 106V152"/><path class="wire v3" d="M180 106V152"/><path class="wire v5" d="M230 106V152"/>
+      <g class="mid small">
+        <text x="124" y="172">GND</text><text x="180" y="172">OUT</text><text x="234" y="172">IN</text>
+        <text x="180" y="190">3.3V</text><text x="234" y="190">5V</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<div class="panel warn">
+  <h2>Before plugging in USB</h2>
+  <ul>
+    <li>The radio's VCC goes to the regulator's <strong>OUT</strong>, never to 5V.</li>
+    <li>The regulator's metal tab is connected to OUT. Don't let it touch GND or 5V.</li>
+    <li>Place the capacitor close to the radio, with its − leg on GND. The stripe marks − on aluminium can capacitors, but + on tantalum ones.</li>
+    <li>Check the labels on your own parts: some modules use a different pin order.</li>
+  </ul>
+</div>
+</body>
+</html>
